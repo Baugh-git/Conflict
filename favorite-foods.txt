@@ -1,3 +1,8 @@
 Pasta
+<<<<<<< .merge_file_y4Rd0s
 Beef
 Cheese pizza
+=======
+Bagel with cream cheese
+pizza
+>>>>>>> .merge_file_0LVBS2
